@@ -1,0 +1,2 @@
+-keepattributes *Annotation*
+-keep class com.langlabs.jbrfamily.core.model.** { *; }
