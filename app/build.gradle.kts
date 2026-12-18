@@ -9,7 +9,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.langlabs.jbrfamily.app"
+        applicationId = "com.langlabs.jbrfamily"
         minSdk = 26
         targetSdk = 34
         versionCode = 1

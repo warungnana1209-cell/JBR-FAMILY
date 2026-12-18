@@ -11,10 +11,10 @@ object MentionParser {
         maxMentions: Int = 5
     ): List<String> {
         val byName = members.associateBy { it.username.lowercase() }
-        return mentionRegex.findAll(text)
+        return mentionRegex.findAll(text).toList()
             .mapNotNull { match -> byName[match.groupValues[1].lowercase()]?.uid }
             .distinct()
-            .take(maxMentions)
+            .take(maxMentions).toList()
     }
 
     fun activeMentionQuery(text: String): String? {
